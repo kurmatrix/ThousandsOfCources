@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Thousands of cources</string>
+    <string name="favorite">Избранное</string>
+    <string name="login">Вход</string>
+    <string name="email">Email</string>
+    <string name="example_gmail_com">example@gmail.com</string>
+    <string name="password">Пароль</string>
+    <string name="enter_pass">Введите пароль</string>
+    <string name="no_account">Нет аккаунта?</string>
+    <string name="registration">Регистрация</string>
+    <string name="forgot_password">Забыл пароль</string>
+    <string name="description_stroke">stroke</string>
+    <string name="description_vk">description_vk</string>
+    <string name="description_ok">description_ok</string>
+    <string name="description_search_filter">description_search_filter</string>
+    <string name="description_sort">description_sort</string>
+    <string name="description_main">description_main</string>
+    <string name="description_favorite">description_favorite</string>
+    <string name="description_account">description_account</string>
+    <string name="description_imagecard">description_imagecard</string>
+    <string name="description_bookmark">description_bookmark</string>
+    <string name="description_bookmark_fill">description_bookmark_fill</string>
+    <string name="description_star">description_star</string>
+    <string name="example_rate">4.9</string>
+    <string name="example_date">2 февраля 2024</string>
+    <string name="example_title">Java-разработчик с нуля</string>
+    <string name="example_description">Освойте backend-разработку и программирование на Java, фреймворки Spring и Maven, работу с базами данных и API. Создайте свой собственный проект, собрав портфолио и став востребованным специалистом для любой IT компании.</string>
+    <string name="example_price">12 000 Р</string>
+    <string name="description_more">description_more</string>
+</resources>
